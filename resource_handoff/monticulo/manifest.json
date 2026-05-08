@@ -1,0 +1,16 @@
+{
+  "resource_id": "monticulo",
+  "bundle_name": "monticulo_programmatic_handoff.zip",
+  "description": "Bundle de handoff para transferir el recurso programatico monticulo como unidad portable de trabajo.",
+  "resource_files": [
+    "assets/source/cono/cono_monticulo.svg",
+    "authoring/base/monticulo.py",
+    "stickers/monticulo/__init__.py",
+    "stickers/monticulo/filling_mound.py",
+    "stickers/monticulo/sticker.py"
+  ],
+  "documentation_files": [],
+  "shared_files": [
+    "stickers/svg_hierarchy_mobject.py"
+  ]
+}

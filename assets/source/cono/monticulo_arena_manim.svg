@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="900"
+   height="520"
+   viewBox="0 0 900 520"
+   version="1.1"
+   id="svg_monticulo_arena"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs">
+    <linearGradient
+       id="grad_arena"
+       x1="0"
+       y1="0"
+       x2="0"
+       y2="1">
+      <stop
+         offset="0%"
+         stop-color="#f4d58d"
+         id="stop1" />
+      <stop
+         offset="100%"
+         stop-color="#c99a45"
+         id="stop2" />
+    </linearGradient>
+    <marker
+       id="flecha"
+       markerWidth="10"
+       markerHeight="10"
+       refX="5"
+       refY="5"
+       orient="auto-start-reverse">
+      <path
+         d="M 0 0 L 10 5 L 0 10 z"
+         fill="#2d2d2d"
+         id="path2" />
+    </marker>
+  </defs>
+  <!-- Fondo transparente por defecto -->
+  <g
+     id="escena">
+    <!-- Suelo -->
+    <line
+       id="suelo"
+       x1="110"
+       y1="420"
+       x2="790"
+       y2="420"
+       stroke="#6b6b6b"
+       stroke-width="5"
+       stroke-linecap="round" />
+    <!-- Sombra suave bajo el montículo -->
+    <ellipse
+       id="sombra_monticulo"
+       cx="450"
+       cy="427"
+       rx="260"
+       ry="24"
+       fill="#000000"
+       opacity="0.12" />
+    <!-- Relleno principal del montículo. Base fija en y=420. -->
+    <path
+       id="monticulo_relleno"
+       d="M 190 420           C 250 382, 315 308, 382 225           C 415 183, 438 145, 450 115           C 462 145, 485 183, 518 225           C 585 308, 650 382, 710 420           Z"
+       fill="url(#grad_arena)"
+       stroke="none" />
+    <!-- Borde exterior del montículo -->
+    <path
+       id="borde_monticulo"
+       d="M 190 420           C 250 382, 315 308, 382 225           C 415 183, 438 145, 450 115           C 462 145, 485 183, 518 225           C 585 308, 650 382, 710 420"
+       fill="none"
+       stroke="#8c6239"
+       stroke-width="5"
+       stroke-linecap="round"
+       stroke-linejoin="round" />
+    <!-- Perfil interno leve para dar textura -->
+    <path
+       id="curva_textura_1"
+       d="M 275 400 C 350 360, 410 270, 445 145"
+       fill="none"
+       stroke="#fff0bd"
+       stroke-width="3"
+       opacity="0.45"
+       stroke-linecap="round" />
+    <path
+       id="curva_textura_2"
+       d="M 620 398 C 545 355, 493 270, 455 145"
+       fill="none"
+       stroke="#a87832"
+       stroke-width="3"
+       opacity="0.35"
+       stroke-linecap="round" />
+    <!-- Granos de arena, agrupados para poder animarlos o ocultarlos -->
+    <g
+       id="granos_arena"
+       fill="#8c6239"
+       opacity="0.65">
+      <circle
+         id="grano_01"
+         cx="343"
+         cy="360"
+         r="3" />
+      <circle
+         id="grano_02"
+         cx="385"
+         cy="318"
+         r="2.4" />
+      <circle
+         id="grano_03"
+         cx="426"
+         cy="260"
+         r="2.8" />
+      <circle
+         id="grano_04"
+         cx="473"
+         cy="247"
+         r="2.2" />
+      <circle
+         id="grano_05"
+         cx="514"
+         cy="315"
+         r="3" />
+      <circle
+         id="grano_06"
+         cx="565"
+         cy="370"
+         r="2.6" />
+      <circle
+         id="grano_07"
+         cx="298"
+         cy="399"
+         r="2.5" />
+      <circle
+         id="grano_08"
+         cx="616"
+         cy="405"
+         r="2.5" />
+      <circle
+         id="grano_09"
+         cx="452"
+         cy="190"
+         r="2" />
+      <circle
+         id="grano_10"
+         cx="390"
+         cy="388"
+         r="2" />
+      <circle
+         id="grano_11"
+         cx="520"
+         cy="390"
+         r="2" />
+    </g>
+    <!-- Línea de altura h -->
+    <line
+       id="altura_h"
+       x1="450"
+       y1="420"
+       x2="450"
+       y2="115"
+       stroke="#1f77b4"
+       stroke-width="4"
+       stroke-dasharray="10 8"
+       marker-start="url(#flecha)"
+       marker-end="url(#flecha)" />
+    <!-- Línea de radio r -->
+    <line
+       id="radio_r"
+       x1="450"
+       y1="420"
+       x2="710"
+       y2="420"
+       stroke="#d62728"
+       stroke-width="4"
+       stroke-dasharray="10 8"
+       marker-start="url(#flecha)"
+       marker-end="url(#flecha)" />
+    <!-- Línea generatriz opcional -->
+    <line
+       id="generatriz_s"
+       x1="450"
+       y1="115"
+       x2="710"
+       y2="420"
+       stroke="#2ca02c"
+       stroke-width="3.5"
+       stroke-dasharray="8 7"
+       opacity="0.9" />
+    <!-- Etiquetas editables en Inkscape -->
+    <text
+       id="texto_h"
+       x="465"
+       y="275"
+       font-family="Arial, sans-serif"
+       font-size="36"
+       fill="#1f77b4">h</text>
+    <text
+       id="texto_r"
+       x="570"
+       y="455"
+       font-family="Arial, sans-serif"
+       font-size="36"
+       fill="#d62728">r</text>
+    <text
+       id="texto_s"
+       x="610"
+       y="255"
+       font-family="Arial, sans-serif"
+       font-size="32"
+       fill="#2ca02c">s</text>
+    <!-- Punto superior y centro de base para referencias en Manim -->
+    <circle
+       id="punto_cima"
+       cx="450"
+       cy="115"
+       r="6"
+       fill="#333333" />
+    <circle
+       id="punto_base_centro"
+       cx="450"
+       cy="420"
+       r="6"
+       fill="#333333" />
+  </g>
+</svg>

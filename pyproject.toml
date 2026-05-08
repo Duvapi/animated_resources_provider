@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=64.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stickers-backend"
+version = "0.1.0"
+dependencies = [
+    "manim",
+    "svgelements",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["stickers*", "authoring*"]

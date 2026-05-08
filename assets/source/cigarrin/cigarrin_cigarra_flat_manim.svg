@@ -1,0 +1,342 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="900"
+   height="900"
+   viewBox="0 0 900 900"
+   version="1.1"
+   id="svg_cigarrin_flat_manim"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <g
+     id="escena">
+    <ellipse
+       id="sombra"
+       cx="450"
+       cy="760"
+       rx="210"
+       ry="42"
+       fill="#d9d9d9" />
+    <g
+       id="patas"
+       stroke="#46604A"
+       stroke-width="10"
+       stroke-linecap="round"
+       fill="none">
+      <path
+         id="pata_izq_1"
+         d="M 395 585 Q 350 635 320 700" />
+      <path
+         id="pata_izq_2"
+         d="M 420 610 Q 390 670 370 735" />
+      <path
+         id="pata_izq_3"
+         d="M 440 625 Q 430 690 425 752" />
+      <path
+         id="pata_der_1"
+         d="M 505 585 Q 550 635 580 700" />
+      <path
+         id="pata_der_2"
+         d="M 480 610 Q 510 670 530 735" />
+      <path
+         id="pata_der_3"
+         d="M 460 625 Q 470 690 475 752" />
+    </g>
+    <g
+       id="alas">
+      <path
+         id="ala_izq"
+         d="M 445 360            C 355 265, 245 245, 180 320            C 130 378, 142 472, 225 535            C 285 581, 365 585, 425 535            C 450 515, 462 488, 465 455            C 468 420, 462 392, 445 360 Z"
+         fill="#DCEFF5"
+         fill-opacity="1"
+         stroke="#7AA6B8"
+         stroke-width="5" />
+      <path
+         id="ala_der"
+         d="M 455 360            C 545 265, 655 245, 720 320            C 770 378, 758 472, 675 535            C 615 581, 535 585, 475 535            C 450 515, 438 488, 435 455            C 432 420, 438 392, 455 360 Z"
+         fill="#DCEFF5"
+         fill-opacity="1"
+         stroke="#7AA6B8"
+         stroke-width="5" />
+      <g
+         id="venas_ala_izq"
+         stroke="#9CC5D3"
+         stroke-width="3"
+         fill="none"
+         stroke-linecap="round">
+        <path
+           id="vena_ala_izq_1"
+           d="M 445 370 Q 365 350 250 345" />
+        <path
+           id="vena_ala_izq_2"
+           d="M 450 390 Q 350 400 230 470" />
+        <path
+           id="vena_ala_izq_3"
+           d="M 445 415 Q 360 470 275 530" />
+      </g>
+      <g
+         id="venas_ala_der"
+         stroke="#9CC5D3"
+         stroke-width="3"
+         fill="none"
+         stroke-linecap="round">
+        <path
+           id="vena_ala_der_1"
+           d="M 455 370 Q 535 350 650 345" />
+        <path
+           id="vena_ala_der_2"
+           d="M 450 390 Q 550 400 670 470" />
+        <path
+           id="vena_ala_der_3"
+           d="M 455 415 Q 540 470 625 530" />
+      </g>
+    </g>
+    <g
+       id="cuerpo">
+      <ellipse
+         id="torax"
+         cx="450"
+         cy="410"
+         rx="110"
+         ry="115"
+         fill="#7FBF7A"
+         stroke="#406343"
+         stroke-width="6" />
+      <ellipse
+         id="abdomen_segmento_1"
+         cx="450"
+         cy="505"
+         rx="95"
+         ry="60"
+         fill="#7FB069"
+         stroke="#406343"
+         stroke-width="5" />
+      <ellipse
+         id="abdomen_segmento_2"
+         cx="450"
+         cy="560"
+         rx="85"
+         ry="52"
+         fill="#88B872"
+         stroke="#406343"
+         stroke-width="5" />
+      <ellipse
+         id="abdomen_segmento_3"
+         cx="450"
+         cy="610"
+         rx="74"
+         ry="46"
+         fill="#92C57B"
+         stroke="#406343"
+         stroke-width="5" />
+      <ellipse
+         id="abdomen_segmento_4"
+         cx="450"
+         cy="653"
+         rx="60"
+         ry="40"
+         fill="#9ECF86"
+         stroke="#406343"
+         stroke-width="5" />
+      <path
+         id="abdomen_central"
+         d="M 450 450 L 450 690"
+         stroke="#5A7F55"
+         stroke-width="4"
+         opacity="0.55" />
+    </g>
+    <g
+       id="cabeza">
+      <circle
+         id="cabeza_base"
+         cx="450"
+         cy="285"
+         r="88"
+         fill="#A7D97B"
+         stroke="#406343"
+         stroke-width="6" />
+      <g
+         id="ojos_abiertos"
+         style="display:inline">
+        <circle
+           id="ojo_izq"
+           cx="412"
+           cy="270"
+           r="26"
+           fill="#ffffff"
+           stroke="#355b40"
+           stroke-width="4" />
+        <circle
+           id="ojo_der"
+           cx="488"
+           cy="270"
+           r="26"
+           fill="#ffffff"
+           stroke="#355b40"
+           stroke-width="4" />
+        <circle
+           id="pupila_izq"
+           cx="418"
+           cy="275"
+           r="10"
+           fill="#243b2a" />
+        <circle
+           id="pupila_der"
+           cx="494"
+           cy="275"
+           r="10"
+           fill="#243b2a" />
+        <circle
+           id="brillo_ojo_izq"
+           cx="422"
+           cy="269"
+           r="3.8"
+           fill="#ffffff" />
+        <circle
+           id="brillo_ojo_der"
+           cx="498"
+           cy="269"
+           r="3.8"
+           fill="#ffffff" />
+      </g>
+      <g
+         id="ojos_cerrados"
+         style="display:inline"
+         fill="none"
+         stroke="#355b40"
+         stroke-width="5"
+         stroke-linecap="round"
+         stroke-linejoin="round">
+        <path
+           id="ojo_cerrado_izq"
+           d="m 389,270 q 23,15 46,0" />
+        <path
+           id="ojo_cerrado_der"
+           d="m 465,270 q 23,15 46,0" />
+        <path
+           id="pestana_izq_1"
+           d="m 398,268 -6,-8" />
+        <path
+           id="pestana_izq_2"
+           d="M 412,272 V 261" />
+        <path
+           id="pestana_izq_3"
+           d="m 426,268 6,-8" />
+        <path
+           id="pestana_der_1"
+           d="m 474,268 -6,-8" />
+        <path
+           id="pestana_der_2"
+           d="M 488,272 V 261" />
+        <path
+           id="pestana_der_3"
+           d="m 502,268 6,-8" />
+      </g>
+      <path
+         id="sonrisa"
+         d="M 422 318 Q 450 340 478 318"
+         fill="none"
+         stroke="#355B40"
+         stroke-width="5"
+         stroke-linecap="round" />
+      <path
+         id="mejilla_izq"
+         d="M 384 300 Q 395 307 406 300"
+         fill="none"
+         stroke="#E08E79"
+         stroke-width="4"
+         stroke-linecap="round" />
+      <path
+         id="mejilla_der"
+         d="M 494 300 Q 505 307 516 300"
+         fill="none"
+         stroke="#E08E79"
+         stroke-width="4"
+         stroke-linecap="round" />
+    </g>
+    <g
+       id="antenas"
+       stroke="#406343"
+       stroke-width="7"
+       stroke-linecap="round"
+       fill="none">
+      <path
+         id="antena_izq"
+         d="M 428 215 Q 400 155 360 128" />
+      <path
+         id="antena_der"
+         d="M 472 215 Q 500 155 540 128" />
+      <circle
+         id="punta_antena_izq"
+         cx="360"
+         cy="128"
+         r="8"
+         fill="#406343" />
+      <circle
+         id="punta_antena_der"
+         cx="540"
+         cy="128"
+         r="8"
+         fill="#406343" />
+    </g>
+    <g
+       id="brazos"
+       stroke="#46604A"
+       stroke-width="10"
+       stroke-linecap="round"
+       fill="none">
+      <path
+         id="brazo_izq"
+         d="M 370 420 Q 315 430 280 475" />
+      <path
+         id="brazo_der"
+         d="M 530 420 Q 585 430 620 475" />
+      <circle
+         id="mano_izq"
+         cx="280"
+         cy="475"
+         r="10"
+         fill="#46604A"
+         stroke="none" />
+      <circle
+         id="mano_der"
+         cx="620"
+         cy="475"
+         r="10"
+         fill="#46604A"
+         stroke="none" />
+    </g>
+    <g
+       id="puntos_referencia">
+      <circle
+         id="centro_cabeza"
+         cx="450"
+         cy="285"
+         r="4"
+         fill="#333333"
+         opacity="0.55" />
+      <circle
+         id="centro_torax"
+         cx="450"
+         cy="410"
+         r="4"
+         fill="#333333"
+         opacity="0.55" />
+      <circle
+         id="centro_ala_izq"
+         cx="310"
+         cy="420"
+         r="4"
+         fill="#333333"
+         opacity="0.35" />
+      <circle
+         id="centro_ala_der"
+         cx="590"
+         cy="420"
+         r="4"
+         fill="#333333"
+         opacity="0.35" />
+    </g>
+  </g>
+</svg>

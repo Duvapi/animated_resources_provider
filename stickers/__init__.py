@@ -1,0 +1,1 @@
+from stickers.registry import StickerFactory

@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "name": "cono_1",
+  "fps": 15,
+  "loop": true,
+  "default_scale": 0.75,
+  "frame_glob": "frames/frame_*.png"
+}

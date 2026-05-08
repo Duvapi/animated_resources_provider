@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "name": "radar_1",
+  "fps": 15,
+  "loop": true,
+  "default_scale": 0.75,
+  "start_index": 12,
+  "frame_glob": "frames/frame_*.png"
+}

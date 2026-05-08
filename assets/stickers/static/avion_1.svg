@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="120"
+   height="80"
+   viewBox="0 0 120 80"
+   version="1.1"
+   id="svg5"
+   sodipodi:docname="avion_1.svg"
+   inkscape:version="1.4.3 (0d15f75, 2025-12-25)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs5" />
+  <sodipodi:namedview
+     id="namedview5"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="9.3"
+     inkscape:cx="59.946237"
+     inkscape:cy="40"
+     inkscape:window-width="1920"
+     inkscape:window-height="1010"
+     inkscape:window-x="-11"
+     inkscape:window-y="-11"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg5" />
+  <g
+     id="avion_1"
+     fill="#1f77b4"
+     stroke="#1f77b4"
+     stroke-width="2"
+     stroke-linejoin="round"
+     transform="matrix(0.57882241,0.03594569,-0.66049459,0.39086248,48.981964,13.756303)">
+    <polygon
+       points="72,42 102,30 108,34 90,42 108,50 102,54 72,42 8,42 "
+       id="polygon1"
+       transform="matrix(0.759594,0.04644406,0.7158326,1.505029,-3.0187775,-22.423929)" />
+    <polygon
+       points="64,42 44,42 60,24 70,24 "
+       id="polygon2" />
+    <polygon
+       points="64,42 44,42 60,60 70,60 "
+       id="polygon3" />
+  </g>
+</svg>

@@ -1,0 +1,8 @@
+resource_handoff/*/build/*.zip
+*_animation_bundle.zip
+media/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/

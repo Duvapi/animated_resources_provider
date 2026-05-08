@@ -1,0 +1,18 @@
+{
+  "resource_id": "radar",
+  "bundle_name": "radar_programmatic_handoff.zip",
+  "description": "Bundle de handoff para transferir el recurso programatico radar como unidad portable de trabajo.",
+  "resource_files": [
+    "assets/stickers/static/radar_1.svg",
+    "assets/source/radar/radar_prueba.svg",
+    "authoring/base/radar.py",
+    "stickers/radar/__init__.py",
+    "stickers/radar/paths.py",
+    "stickers/radar/programmatic.py"
+  ],
+  "documentation_files": [],
+  "shared_files": [
+    "stickers/lifecycle.py",
+    "stickers/svg_hierarchy_mobject.py"
+  ]
+}

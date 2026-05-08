@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="210mm"
+   height="297mm"
+   viewBox="0 0 210 297"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="cono_llenado.svg"
+   inkscape:version="1.4.3 (0d15f75, 2025-12-25)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="1.8746663"
+     inkscape:cx="417.40763"
+     inkscape:cy="473.68431"
+     inkscape:window-width="1920"
+     inkscape:window-height="1010"
+     inkscape:window-x="-11"
+     inkscape:window-y="-11"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1"
+     showgrid="false">
+    <inkscape:grid
+       id="grid2"
+       units="mm"
+       originx="0"
+       originy="0"
+       spacingx="0.99999998"
+       spacingy="1"
+       empcolor="#0099e5"
+       empopacity="0.30196078"
+       color="#0099e5"
+       opacity="0.14901961"
+       empspacing="5"
+       enabled="true"
+       visible="false" />
+  </sodipodi:namedview>
+  <defs
+     id="defs1">
+    <linearGradient
+       id="swatch18">
+      <stop
+         style="stop-color:#4b4b4b;stop-opacity:1;"
+         offset="0"
+         id="stop18" />
+    </linearGradient>
+    <linearGradient
+       xlink:href="#swatch18"
+       id="linearGradient18"
+       x1="51.422112"
+       y1="131.39783"
+       x2="104.95683"
+       y2="131.39783"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.989933,0,0,1.0030514,1.0553419,-0.51945818)" />
+  </defs>
+  <g
+     id="layer1">
+    <g
+       id="liquido"
+       inkscape:label="liquido">
+      <path
+         style="fill:#0000ff;fill-opacity:0.550802;stroke:#000000;stroke-width:0.264583;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="m 76.245968,127.49244 0.0998,-1.74647 0.997984,-1.69658 1.197579,-0.69859 2.145667,-1.17263 2.494958,-0.97303 2.919102,-0.82334 1.456333,-0.31015 1.852414,-0.35284 2.328746,-0.31756 6.950962,-0.6704 4.726567,-0.0706 3.46799,0.0873 9.23576,0.93592 5.38082,1.12909 3.03443,0.97032 2.18761,1.02323 1.69364,1.11145 0.52485,0.52485 0.47192,0.56014 0.32638,0.63511 0.13232,0.7145 -0.0529,0.51162 -24.35482,42.64078 z"
+         id="liq_contorno"
+         inkscape:label="liq_contorno" />
+      <ellipse
+         style="display:inline;fill:#0000ff;fill-opacity:0.550802;stroke-width:0.245663"
+         id="liq_super"
+         cx="103.05203"
+         cy="126.47972"
+         rx="26.816"
+         ry="7.812644"
+         inkscape:label="liq_super" />
+    </g>
+    <g
+       id="contorno_cono"
+       inkscape:label="contorno_cono">
+      <ellipse
+         style="fill:none;fill-opacity:0.550802;stroke-width:0.52916667;stroke-dasharray:none;stroke:#000000;stroke-opacity:1"
+         id="elipse"
+         cx="100.99596"
+         cy="92.04248"
+         rx="48.702"
+         ry="7.812644"
+         inkscape:label="elipse" />
+      <path
+         style="fill:none;fill-opacity:0.550802;stroke:#000000;stroke-width:0.52916667;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;stroke-dasharray:none"
+         d="M 105.28763,169.92802 149.60441,92.303096"
+         id="l_der"
+         inkscape:label="l_der" />
+      <path
+         style="fill:none;fill-opacity:0.550802;stroke:#000000;stroke-width:0.529167;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
+         d="M 52.250799,91.720633 105.74143,169.91011"
+         id="l_izq"
+         inkscape:label="l_izq" />
+    </g>
+    <g
+       id="dimenciones"
+       inkscape:label="dimenciones">
+      <path
+         style="fill:none;fill-opacity:0.789668;stroke:#000000;stroke-width:0.26458333;stroke-dasharray:0.79374996,0.79374996;stroke-opacity:1;stroke-dashoffset:0"
+         d="m 105.51808,169.68221 -0.795,-42.6596"
+         id="altura"
+         inkscape:label="altura" />
+      <path
+         style="fill:none;fill-opacity:0.789668;stroke:#000000;stroke-width:0.26458333;stroke-dasharray:0.79374996,0.79374996;stroke-opacity:1;stroke-dashoffset:0.02645833"
+         d="m 104.81325,127.26789 24.8733,-0.0512"
+         id="radio"
+         inkscape:label="radio" />
+    </g>
+  </g>
+</svg>

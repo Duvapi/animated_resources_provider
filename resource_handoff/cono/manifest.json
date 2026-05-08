@@ -1,0 +1,17 @@
+{
+  "resource_id": "cono",
+  "bundle_name": "cono_programmatic_handoff.zip",
+  "description": "Bundle de handoff para transferir el recurso programatico cono como unidad portable de trabajo.",
+  "resource_files": [
+    "assets/source/cono/cono_llenado.svg",
+    "authoring/base/cono_prueba1.py",
+    "stickers/cono/__init__.py",
+    "stickers/cono/filling_cone.py",
+    "stickers/cono/overlays.py",
+    "stickers/cono/sticker.py"
+  ],
+  "documentation_files": [],
+  "shared_files": [
+    "stickers/svg_hierarchy_mobject.py"
+  ]
+}

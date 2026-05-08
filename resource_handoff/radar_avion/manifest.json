@@ -1,0 +1,28 @@
+{
+  "resource_id": "radar_avion",
+  "bundle_name": "radar_avion_programmatic_handoff.zip",
+  "description": "Bundle de handoff cerrado para transferir el recurso compuesto radar_avion como unidad portable de trabajo.",
+  "resource_files": [
+    "assets/source/plane/plane.svg",
+    "assets/stickers/animated/radar_1/manifest.json",
+    "authoring/composite/radar_avion3.py",
+    "stickers/__init__.py",
+    "stickers/asset_animated_sticker.py",
+    "stickers/lifecycle.py",
+    "stickers/plane.py",
+    "stickers/radar/__init__.py",
+    "stickers/radar/frames.py",
+    "stickers/radar/paths.py",
+    "stickers/radar_avion/__init__.py",
+    "stickers/radar_avion/diagram.py",
+    "stickers/radar_avion/sticker.py",
+    "stickers/registry.py"
+  ],
+  "resource_globs": [
+    "assets/stickers/animated/radar_1/frames/*.png"
+  ],
+  "documentation_files": [
+    "docs/LOCAL_ADAPTERS.md"
+  ],
+  "shared_files": []
+}

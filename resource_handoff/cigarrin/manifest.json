@@ -1,0 +1,33 @@
+{
+  "resource_id": "cigarrin",
+  "bundle_name": "cigarrin_animation_bundle.zip",
+  "description": "Bundle de handoff para transferir el recurso cigarrin como unidad portable de trabajo.",
+  "resource_files": [
+    "assets/source/cigarrin/cigarrin_cigarra_flat_manim.svg",
+    "assets/source/cigarrin/cigarrin_lateral_flat_manim.svg",
+    "authoring/base/cigarrin.py",
+    "authoring/base/cigarrin_lateral.py",
+    "authoring/base/cigarrin_aproximacion.py",
+    "authoring/base/cigarrin_aterrizaje.py",
+    "authoring/base/cigarrin_aterrizaje_detallado.py",
+    "authoring/base/cigarrin_cb_bd.py",
+    "authoring/base/cigarrin_ac_cb_bd.py",
+    "authoring/base/cigarrin_lateral_walk.py",
+    "stickers/cigarrin/__init__.py",
+    "stickers/cigarrin/actor.py",
+    "stickers/cigarrin/assets.py",
+    "stickers/cigarrin/base_view.py",
+    "stickers/cigarrin/front_view.py",
+    "stickers/cigarrin/ground_plane.py",
+    "stickers/cigarrin/programmatic_leg.py",
+    "stickers/cigarrin/side_view.py",
+    "stickers/cigarrin/space_3d.py",
+    "stickers/cigarrin/sticker.py"
+  ],
+  "documentation_files": [
+    "docs/BD_MEJORAS_CAMINATA.md"
+  ],
+  "shared_files": [
+    "stickers/svg_hierarchy_mobject.py"
+  ]
+}

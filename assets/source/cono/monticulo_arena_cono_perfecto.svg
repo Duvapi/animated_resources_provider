@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="900"
+   height="520"
+   viewBox="0 0 900 520"
+   version="1.1"
+   id="svg_monticulo_arena_cono_perfecto"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs">
+    <linearGradient
+       id="grad_arena"
+       x1="0"
+       y1="0"
+       x2="0"
+       y2="1">
+      <stop
+         offset="0%"
+         stop-color="#f4d58d"
+         id="stop1" />
+      <stop
+         offset="100%"
+         stop-color="#d8a24d"
+         id="stop2" />
+    </linearGradient>
+    <marker
+       id="flecha"
+       markerWidth="10"
+       markerHeight="10"
+       refX="5"
+       refY="5"
+       orient="auto-start-reverse">
+      <path
+         d="M 0 0 L 10 5 L 0 10 z"
+         fill="#2d2d2d"
+         id="path2" />
+    </marker>
+  </defs>
+  <g
+     id="escena">
+    <!-- Suelo -->
+    <line
+       id="suelo"
+       x1="110"
+       y1="420"
+       x2="790"
+       y2="420"
+       stroke="#6b6b6b"
+       stroke-width="5"
+       stroke-linecap="round" />
+    <!-- Sombra bajo el cono -->
+    <ellipse
+       id="sombra_monticulo"
+       cx="450"
+       cy="427"
+       rx="255"
+       ry="20"
+       fill="#000000"
+       opacity="0.10" />
+    <!-- Cono perfecto: vista lateral como triángulo isósceles -->
+    <path
+       id="monticulo_relleno"
+       d="M 200 420 L 450 120 L 700 420 Z"
+       fill="url(#grad_arena)"
+       stroke="none" />
+    <!-- Borde exterior del cono -->
+    <path
+       id="borde_monticulo"
+       d="M 200 420 L 450 120 L 700 420"
+       fill="none"
+       stroke="#8c6239"
+       stroke-width="5"
+       stroke-linecap="round"
+       stroke-linejoin="round" />
+    <!-- Línea de altura h -->
+    <line
+       id="altura_h"
+       x1="450"
+       y1="420"
+       x2="450"
+       y2="120"
+       stroke="#1f77b4"
+       stroke-width="4"
+       stroke-dasharray="10 8"
+       marker-start="url(#flecha)"
+       marker-end="url(#flecha)" />
+    <!-- Línea de radio r -->
+    <line
+       id="radio_r"
+       x1="450"
+       y1="420"
+       x2="700"
+       y2="420"
+       stroke="#d62728"
+       stroke-width="4"
+       stroke-dasharray="10 8"
+       marker-start="url(#flecha)"
+       marker-end="url(#flecha)" />
+    <!-- Generatriz -->
+    <line
+       id="generatriz_s"
+       x1="450"
+       y1="120"
+       x2="700"
+       y2="420"
+       stroke="#2ca02c"
+       stroke-width="3.5"
+       stroke-dasharray="8 7"
+       opacity="0.9" />
+    <!-- Etiquetas -->
+    <text
+       id="texto_h"
+       x="465"
+       y="280"
+       font-family="Arial, sans-serif"
+       font-size="36"
+       fill="#1f77b4">h</text>
+    <text
+       id="texto_r"
+       x="565"
+       y="455"
+       font-family="Arial, sans-serif"
+       font-size="36"
+       fill="#d62728">r</text>
+    <text
+       id="texto_s"
+       x="603"
+       y="250"
+       font-family="Arial, sans-serif"
+       font-size="32"
+       fill="#2ca02c">s</text>
+    <!-- Puntos de referencia -->
+    <circle
+       id="punto_cima"
+       cx="450"
+       cy="120"
+       r="6"
+       fill="#333333" />
+    <circle
+       id="punto_base_centro"
+       cx="450"
+       cy="420"
+       r="6"
+       fill="#333333" />
+  </g>
+</svg>

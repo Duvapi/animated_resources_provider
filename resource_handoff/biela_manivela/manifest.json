@@ -1,0 +1,18 @@
+{
+  "resource_id": "biela_manivela",
+  "bundle_name": "biela_manivela_programmatic_handoff.zip",
+  "description": "Bundle de handoff para transferir el recurso programatico biela_manivela como unidad portable de trabajo.",
+  "resource_files": [
+    "assets/source/biela_manivela/biela_manivela_original_v2.svg",
+    "authoring/base/biela_manivela.py",
+    "stickers/biela_manivela/__init__.py",
+    "stickers/biela_manivela/mechanism.py",
+    "stickers/biela_manivela/overlays.py",
+    "stickers/biela_manivela/sticker.py"
+  ],
+  "documentation_files": [],
+  "shared_files": [
+    "stickers/lifecycle.py",
+    "stickers/svg_hierarchy_mobject.py"
+  ]
+}
