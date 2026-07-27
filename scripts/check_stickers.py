@@ -63,6 +63,8 @@ def check_manifest_validation() -> None:
 def check_registry_resolution() -> None:
     expected = [
         "biela_manivela.programmatic.v1",
+        "cilindro.programmatic.v1",
+        "cilindro.static.v1",
         "cono.frames.v1",
         "radar.frames.v1",
         "radar.programmatic.v1",
@@ -95,6 +97,8 @@ def check_legacy_ids_rejected() -> None:
 def check_basic_creation() -> None:
     ids = [
         "biela_manivela.programmatic.v1",
+        "cilindro.programmatic.v1",
+        "cilindro.static.v1",
         "cono.frames.v1",
         "radar.frames.v1",
         "radar.programmatic.v1",

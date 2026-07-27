@@ -1,5 +1,9 @@
 from stickers.avion import create_avion_static_v1
 from stickers.biela_manivela import create_biela_manivela_programmatic
+from stickers.cilindro import (
+    create_cilindro_programmatic_v1,
+    create_cilindro_static_v1,
+)
 from stickers.cono import (
     create_cono_frames_v1,
     create_cono_programmatic,
@@ -21,6 +25,8 @@ class StickerFactory:
         "avion.static.v1": create_avion_static_v1,
         "biela_manivela.programmatic.v1": create_biela_manivela_programmatic,
         "cigarrin.programmatic.v1": create_cigarrin_programmatic,
+        "cilindro.programmatic.v1": create_cilindro_programmatic_v1,
+        "cilindro.static.v1": create_cilindro_static_v1,
         "cono.frames.v1": create_cono_frames_v1,
         "cono.programmatic.v1": create_cono_programmatic,
         "monticulo.programmatic.v1": create_monticulo_programmatic,

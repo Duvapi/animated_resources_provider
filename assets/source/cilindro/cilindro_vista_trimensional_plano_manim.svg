@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1200" height="800" viewBox="0 0 1200 800"
+     xmlns="http://www.w3.org/2000/svg">
+
+  <title>Cilindro plano en vista trimensional</title>
+  <desc>SVG plano con grupos identificados para animación en Manim.</desc>
+
+  <defs>
+    <style>
+      .outline { fill: none; stroke: #1f4e79; stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+      .hidden  { fill: none; stroke: #1f4e79; stroke-width: 4; stroke-dasharray: 16 14; stroke-linecap: round; }
+      .guide   { fill: none; stroke: #263238; stroke-width: 4; stroke-dasharray: 10 10; stroke-linecap: round; }
+      .label   { font-family: "Latin Modern Roman", "Times New Roman", serif; font-size: 54px; fill: #111111; }
+      .small   { font-family: "Latin Modern Roman", "Times New Roman", serif; font-size: 40px; fill: #111111; }
+    </style>
+
+    <marker id="arrow" markerWidth="16" markerHeight="16"
+            refX="8" refY="8" orient="auto-start-reverse">
+      <path d="M 2 2 L 14 8 L 2 14 Z" fill="#263238"/>
+    </marker>
+  </defs>
+
+  <!-- Fondo transparente: no rectángulo de fondo -->
+
+  <!-- Cilindro completo -->
+  <g id="cilindro">
+
+    <!-- Superficie lateral plana -->
+    <g id="superficie_lateral">
+      <path id="manto_cilindrico"
+            d="M 340 250
+               C 340 250, 340 600, 340 600
+               C 340 670, 860 670, 860 600
+               L 860 250
+               C 860 320, 340 320, 340 250 Z"
+            fill="#9fc5e8" opacity="0.75"/>
+    </g>
+
+    <!-- Base inferior visible -->
+    <g id="base_inferior">
+      <ellipse id="base_inferior_relleno"
+               cx="600" cy="600" rx="260" ry="70"
+               fill="#6fa8dc" opacity="0.85"/>
+      <path id="base_inferior_contorno_visible"
+            d="M 340 600
+               C 340 670, 860 670, 860 600"
+            class="outline"/>
+      <path id="base_inferior_contorno_oculto"
+            d="M 340 600
+               C 340 530, 860 530, 860 600"
+            class="hidden"/>
+    </g>
+
+    <!-- Tapa superior -->
+    <g id="tapa_superior">
+      <ellipse id="tapa_superior_relleno"
+               cx="600" cy="250" rx="260" ry="70"
+               fill="#cfe2f3" opacity="0.95"/>
+      <ellipse id="tapa_superior_contorno"
+               cx="600" cy="250" rx="260" ry="70"
+               class="outline"/>
+    </g>
+
+    <!-- Bordes laterales -->
+    <g id="bordes_laterales">
+      <path id="borde_lateral_izquierdo"
+            d="M 340 250 L 340 600"
+            class="outline"/>
+      <path id="borde_lateral_derecho"
+            d="M 860 250 L 860 600"
+            class="outline"/>
+    </g>
+
+  </g>
+
+  <!-- Medidas -->
+  <g id="medidas">
+
+    <!-- Radio superior -->
+    <g id="radio_r">
+      <circle id="centro_tapa" cx="600" cy="250" r="9" fill="#111111"/>
+      <line id="segmento_radio"
+            x1="600" y1="250" x2="860" y2="250"
+            class="guide"/>
+      <text id="label_r" x="720" y="230" class="label">r</text>
+    </g>
+
+    <!-- Altura -->
+    <g id="altura_h">
+      <line id="guia_altura_superior"
+            x1="860" y1="250" x2="960" y2="250"
+            class="guide"/>
+      <line id="guia_altura_inferior"
+            x1="860" y1="600" x2="960" y2="600"
+            class="guide"/>
+      <line id="flecha_altura"
+            x1="940" y1="250" x2="940" y2="600"
+            stroke="#263238" stroke-width="5"
+            marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+      <text id="label_h" x="970" y="440" class="label">h</text>
+    </g>
+
+  </g>
+
+  <!-- Anclas auxiliares para Manim: invisibles pero seleccionables -->
+  <g id="anclas" opacity="0">
+    <circle id="anchor_top_center" cx="600" cy="250" r="6" fill="#000000"/>
+    <circle id="anchor_bottom_center" cx="600" cy="600" r="6" fill="#000000"/>
+    <circle id="anchor_left_mid" cx="340" cy="425" r="6" fill="#000000"/>
+    <circle id="anchor_right_mid" cx="860" cy="425" r="6" fill="#000000"/>
+  </g>
+
+</svg>
